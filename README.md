@@ -1,4 +1,10 @@
-# Hello World 👋
+ # Hello World 👋
+Soy Francisco Melchor  
+Estudiante en Sistemas Computacionales  
+## Actualmente aprendiendo:
+- C#
+- Fundamentos de Programacion
+- Programacion Orientada a Objetos
 
 <!--
 **ItzFrxn/ItzFrxn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
